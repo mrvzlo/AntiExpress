@@ -1,0 +1,56 @@
+.header {
+  background-color: var(--bg-block);
+  border: solid 1px var(--border);
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  font-size: 125%;
+  line-height: 2;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 1px 4px var(--shadow);
+}
+
+.header .separator {
+  margin: auto;
+}
+
+.header .container {
+  display: flex;
+  padding: 4px;
+  gap: 16px;
+}
+
+.header span {
+  background-color: var(--bg-badge);
+  display: inline-block;
+  width: 36px;
+  height: 20px;
+  line-height: 20px;
+  right: 0;
+  top: 0;
+  font-size: 14px;
+  border-radius: 50px;
+  position: absolute;
+}
+
+.header .logo {
+  font-weight: bold;
+}
+
+.pointer i {
+  transition: color 0.3s ease;
+}
+
+.pointer:hover i {
+  color: var(--text-h);
+}
+
+.header .cart {
+  position: relative;
+  padding-right: 24px;
+}
+
+.popover-container {
+  position: relative;
+}

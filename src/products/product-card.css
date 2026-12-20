@@ -1,0 +1,73 @@
+.card {
+  text-align: left;
+  border: solid 1px var(--border);
+  background-color: var(--bg-block);
+  padding: 4px;
+  border-radius: var(--card-radius);
+  position: relative;
+}
+
+.card:hover {
+  cursor: pointer;
+  box-shadow:
+    1px 1px 4px var(--shadow),
+    -1px 1px 4px var(--shadow),
+    1px -1px 4px var(--shadow),
+    -1px -1px 4px var(--shadow);
+}
+
+.card .title {
+  min-height: 60px;
+  max-width: 200px;
+}
+
+.card .info {
+  font-size: 14px;
+}
+
+.card .price {
+  font-weight: bold;
+  font-size: 125%;
+  color: var(--text-h);
+}
+
+.card .discount {
+  color: var(--accent);
+  font-size: 18px;
+  padding-left: 10px;
+  font-weight: bolder;
+}
+
+.card .cart {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  margin: 4px;
+  padding: 4px;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  line-height: 48px;
+  font-size: 30px;
+  text-align: center;
+  background-color: var(--bg-badge);
+  color: var(--text-h);
+}
+
+.card:hover .cart {
+  opacity: 1;
+}
+
+.card .img {
+  text-align: center;
+  padding: 4px 0 16px 0;
+  font-size: 64px;
+  color: var(--text-h);
+}
+
+.card button {
+  border: none;
+  cursor: pointer;
+}

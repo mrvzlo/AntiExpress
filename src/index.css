@@ -1,0 +1,117 @@
+#root > *[data-theme="light"] {
+  --text: #374151;
+  --text-h: #111827;
+  --bg: #eda;
+  --bg-block: #f0e8e4;
+  --bg-badge: #ebaf60;
+  --border: #bb9;
+  --shadow: #0004;
+  --card-radius: 4px;
+  --card-gap: 8px;
+}
+
+#root > *[data-theme="dark"] {
+  --text: #9ca3af;
+  --text-h: #f3f4f6;
+  --bg: #16171d;
+  --bg-block: #333;
+  --bg-badge: #eee2;
+  --border: #2e303a;
+  --shadow: #777;
+  --card-radius: 0;
+  --card-gap: 4px;
+}
+
+#root > *[data-theme="cloudy"] {
+  --text: #abc;
+  --text-h: #dde;
+  --bg: #124;
+  --bg-block: #235;
+  --bg-badge: #368;
+  --border: #2a3644;
+  --accent: #8ce;
+  --shadow: #ddf6;
+  --card-radius: 8px;
+  --card-gap: 4px;
+}
+
+#root > *[data-theme="snowy"] {
+  --text: #222;
+  --text-h: #555;
+  --bg: #eee;
+  --bg-block: #ddd;
+  --bg-badge: #8cc;
+  --border: #fff;
+  --shadow: #8cc;
+  --card-radius: 16px;
+  --card-gap: 16px;
+}
+
+#root > * {
+  --accent: #b44;
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: morning light evening dark;
+
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: all 0.3s ease;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+#root {
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+.pointer {
+  cursor: pointer;
+}

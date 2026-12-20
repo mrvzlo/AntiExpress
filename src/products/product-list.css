@@ -1,0 +1,35 @@
+.card-list {
+  display: grid;
+  gap: var(--card-gap);
+  grid-template-columns: repeat(5, 1fr);
+  align-items: stretch;
+}
+
+@media (max-width: 1200px) {
+  .card-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.d-flex {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.category {
+  border: solid 1px var(--border);
+  background-color: var(--bg-block);
+  padding: 4px 16px;
+  border-radius: var(--card-radius);
+  margin-bottom: 8px;
+}
+
+.category.selected {
+  background-color: var(--bg-badge);
+}
