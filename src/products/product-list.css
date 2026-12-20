@@ -20,6 +20,10 @@
 .d-flex {
   display: flex;
   justify-content: space-evenly;
+}
+
+.categories {
+  overflow: auto;
   margin-bottom: 8px;
 }
 

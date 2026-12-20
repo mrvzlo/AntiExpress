@@ -42,7 +42,7 @@ export function ProductList() {
 
 function CategoryList({ onSelect: setFilteredType, selected }: CategoryListProps) {
   return (
-    <div className="d-flex">
+    <div className="d-flex categories">
       <CategoryButton onSelect={setFilteredType} selected={selected} name="All" value={null}></CategoryButton>
       {Object.entries(ProductType).map(([category, value]) => (
         <CategoryButton key={category} onSelect={setFilteredType} selected={selected} name={category} value={value}></CategoryButton>

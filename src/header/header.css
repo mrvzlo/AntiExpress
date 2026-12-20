@@ -17,7 +17,7 @@
 
 .header .container {
   display: flex;
-  padding: 4px;
+  padding: 4px 16px;
   gap: 16px;
 }
 
