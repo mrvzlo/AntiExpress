@@ -20,6 +20,7 @@
 .d-flex {
   display: flex;
   justify-content: space-evenly;
+  margin-bottom: 8px;
 }
 
 .category {
@@ -27,7 +28,6 @@
   background-color: var(--bg-block);
   padding: 4px 16px;
   border-radius: var(--card-radius);
-  margin-bottom: 8px;
 }
 
 .category.selected {

@@ -2,7 +2,7 @@
   text-align: left;
   border: solid 1px var(--border);
   background-color: var(--bg-block);
-  padding: 4px;
+  padding: var(--card-padding);
   border-radius: var(--card-radius);
   position: relative;
 }
@@ -17,8 +17,12 @@
 }
 
 .card .title {
-  min-height: 60px;
   max-width: 200px;
+  margin-bottom: 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .card .info {
@@ -64,7 +68,9 @@
   text-align: center;
   padding: 4px 0 16px 0;
   font-size: 64px;
-  color: var(--text-h);
+  background-image: linear-gradient(var(--color-a), var(--color-b));
+  color: transparent;
+  background-clip: text;
 }
 
 .card button {

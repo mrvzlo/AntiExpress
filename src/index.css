@@ -8,6 +8,7 @@
   --shadow: #0004;
   --card-radius: 4px;
   --card-gap: 8px;
+  --card-padding: 4px;
 }
 
 #root > *[data-theme="dark"] {
@@ -20,6 +21,7 @@
   --shadow: #777;
   --card-radius: 0;
   --card-gap: 4px;
+  --card-padding: 4px;
 }
 
 #root > *[data-theme="cloudy"] {
@@ -33,6 +35,7 @@
   --shadow: #ddf6;
   --card-radius: 8px;
   --card-gap: 4px;
+  --card-padding: 8px;
 }
 
 #root > *[data-theme="snowy"] {
@@ -45,6 +48,7 @@
   --shadow: #8cc;
   --card-radius: 16px;
   --card-gap: 16px;
+  --card-padding: 8px;
 }
 
 #root > * {
