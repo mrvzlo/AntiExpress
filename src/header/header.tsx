@@ -9,7 +9,9 @@ export function Header() {
   return (
     <div className="header">
       <div className="container">
-        <div className="logo">AntiExpress</div>
+        <div className="logo">
+          Anti<i className="fa-solid fa-x red"></i>press
+        </div>
         <div className="separator"></div>
         <div className="pointer" onClick={siteTheme.change}>
           <i className={weather}></i>

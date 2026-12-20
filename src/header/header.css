@@ -54,3 +54,8 @@
 .popover-container {
   position: relative;
 }
+
+.red {
+  color: red;
+  text-shadow: 0 0 3px var(--text);
+}
